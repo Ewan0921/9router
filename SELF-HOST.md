@@ -2,10 +2,10 @@
 
 本文说明如何基于本仓库发布定制版 `9router` 安装包，以及如何在 VPS 上安装、运行和回滚。VPS **只安装产物、不在本机构建**。
 
-当前定制版本号：`0.5.119-ewan.1`  
+当前定制版本号：`0.6.2-ewan.1`  
 发布 tag 前缀：`cli-v*`（例如 `cli-v0.5.119-ewan.1`）  
 工作流：[.github/workflows/cli-release.yml](.github/workflows/cli-release.yml)  
-当前产物：[CLI 0.5.119-ewan.1 Release](https://github.com/Ewan0921/9router/releases/tag/cli-v0.5.119-ewan.1)
+当前产物：[CLI 0.6.2-ewan.1 Release](https://github.com/Ewan0921/9router/releases/tag/cli-v0.6.2-ewan.1)
 
 ## 原则
 
